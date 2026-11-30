@@ -26,7 +26,7 @@
 <br>9진 피즈 (Gin Fizz)진, 설탕 시럽, 탄산수
 <br>쌉쌀함, 중간도수, 탄산
 <br>https://iba-world.com/iba-cocktail/gin-fizz/
-<br>10아페롤 스프리츠 (Aperol Spritz)아페롤, 프로세코, 탄산수
+<br>10스프리츠 (Aperol Spritz)아페롤, 프로세코, 탄산수
 <br>쌉쌀함, 낮은도수, 탄산
 <br>https://iba-world.com/iba-cocktail/spritz/
 <br>11올드 패션드 (Old Fashioned)위스키, 설탕, 비터스
