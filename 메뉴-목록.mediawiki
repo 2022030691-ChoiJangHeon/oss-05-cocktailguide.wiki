@@ -1,9 +1,9 @@
 번호칵테일 이름주요 재료태그
-1모히토 (Mojito)럼, 라임, 민트, 탄산수
-달콤함, 낮은도수, 허브향
-https://iba-world.com/iba-cocktail/mojito/
-2마가리타 (Margarita)데킬라, 라임, 오렌지 리큐르
-상큼함, 중간도수, 시트러스
+  1모히토 (Mojito)럼, 라임, 민트, 탄산수
+  달콤함, 낮은도수, 허브향
+  https://iba-world.com/iba-cocktail/mojito/
+  2마가리타 (Margarita)데킬라, 라임, 오렌지 리큐르
+  상큼함, 중간도수, 시트러스
 https://iba-world.com/iba-cocktail/margarita/
 3코스모폴리탄 (Cosmopolitan)보드카, 크랜베리 주스, 라임
 상큼함, 중간도수, 과일향
